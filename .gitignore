@@ -1,0 +1,4 @@
+# .gitignore
+l1_day.csv
+__pycache__/
+*.pyc
